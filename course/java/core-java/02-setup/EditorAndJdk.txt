@@ -1,0 +1,6 @@
+Editor: write source
+IDE: write, compile, run, debug
+JDK = Java Development Kit
+Course baseline: Java 17 LTS
+Windows / macOS / Linux
+Select the correct OS and processor architecture

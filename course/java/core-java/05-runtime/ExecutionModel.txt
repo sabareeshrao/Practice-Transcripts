@@ -1,0 +1,3 @@
+Hardware -> operating system -> JVM
+Hello.java -> javac -> Hello.class -> JVM
+java Hello -> main(String[] args)

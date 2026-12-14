@@ -1,0 +1,6 @@
+jshell
+2 + 3
+9 - 6
+print(6);
+System.out.print(6);
+System.out.println("Hello World");

@@ -1,0 +1,4 @@
+Runtime environment = JVM + supporting libraries
+JDK -> runtime components + development tools
+Runtime -> JVM + libraries
+Compatible bytecode + compatible runtime -> portable execution

@@ -1,0 +1,5 @@
+Java: enterprise, web and mobile applications
+JVM languages: Java, Kotlin, Scala, Groovy
+Readability and maintainability; initial boilerplate
+Write once, run anywhere; threads; Collections API; exceptions
+1995: Sun Microsystems; James Gosling; later Oracle acquisition
