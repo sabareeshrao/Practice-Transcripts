@@ -1,0 +1,3 @@
+# Mentor narration standard
+
+Use natural conversational Telugu in Telugu script, with English technical terms and code unchanged. Speak directly as the mentor, using first-person plural (మనము / మనం) and connecting the previous step, current reasoning, and next action. Do not say the instructor did, said, showed, or explained something; do not narrate the transcript conversion, simulator implementation, or reconstruction process in teaching prose. Keep source anchors and reconstruction caveats in separate metadata and terminal labels. Preserve source facts, intentional failures, and sequence; explain why code changes, not just what changes. Apply this standard to every new course and expansion.
