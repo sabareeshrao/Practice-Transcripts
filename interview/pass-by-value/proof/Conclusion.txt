@@ -1,0 +1,7 @@
+Primitive: 10 -> 50 inside -> 10 after
+Mutation: 10 -> 50 inside -> 50 after
+Reassignment: 10 -> 50 inside -> 10 after; same object=true
+Java is always pass-by-value.
+Primitive arguments copy primitive values.
+Object arguments copy reference values.
+Mutating a shared object is not rebinding the caller's reference.

@@ -1,0 +1,3 @@
+cd primitive
+javac --release 17 PrimitiveProof.java
+java PrimitiveProof
