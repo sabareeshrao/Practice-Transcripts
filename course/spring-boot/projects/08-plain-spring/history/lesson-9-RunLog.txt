@@ -1,0 +1,6 @@
+IDE Run → XML schema declaration missing
+IDE Run → malformed pasted XML header
+IDE Run → getBean("dev") → build()
+IDE Run → eager creation of Dev
+IDE Run → two configured beans
+IDE Run → Dev twice, Laptop once

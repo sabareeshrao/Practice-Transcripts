@@ -56,14 +56,38 @@
       "status": "simulated",
       "steps": 62,
       "startStep": 96
+    },
+    {
+      "id": 8,
+      "file": "8 Spring without Boot.txt",
+      "source": "https://www.youtube.com/watch?v=42X_fDrP-Vg",
+      "status": "simulated",
+      "steps": 25,
+      "startStep": 158
+    },
+    {
+      "id": 9,
+      "file": "9 Spring XML Config.txt",
+      "source": "https://www.youtube.com/watch?v=fKwAU1_bn24",
+      "status": "simulated",
+      "steps": 27,
+      "startStep": 183
+    },
+    {
+      "id": 10,
+      "file": "10 Constructor and Setter Injection in Spring.txt",
+      "source": "https://www.youtube.com/watch?v=02Mv2lc-h-8",
+      "status": "simulated",
+      "steps": 59,
+      "startStep": 210
     }
   ],
-  "steps": 157,
-  "learningBlocks": 103,
-  "terminalEvents": 26,
-  "transcriptsCompleted": 7,
-  "logicalFiles": 26,
-  "revisionDiffs": 28,
-  "architectureConnections": 140,
-  "replayEngine": "evolving-file-view-v4"
+  "steps": 268,
+  "learningBlocks": 170,
+  "terminalEvents": 53,
+  "transcriptsCompleted": 10,
+  "logicalFiles": 37,
+  "revisionDiffs": 61,
+  "architectureConnections": 301,
+  "replayEngine": "evolving-file-view-v6"
 }

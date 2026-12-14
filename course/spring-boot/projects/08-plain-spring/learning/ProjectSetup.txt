@@ -1,0 +1,4 @@
+IntelliJ → New Project → Maven Archetype
+Internal catalog → quickstart
+Project: demo-spring | Group: com.telusko | JDK: 21
+Archetype version: unspecified in transcript

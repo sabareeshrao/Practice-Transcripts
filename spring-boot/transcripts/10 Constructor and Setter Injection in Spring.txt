@@ -1,0 +1,128 @@
+#10 Constructor and Setter Injection in Spring
+
+URL: https://www.youtube.com/watch?v=02Mv2lc-h-8
+Views: 137K views
+Date: N/A
+Duration: 15:46
+Channel: Telusko
+
+Transcript
+
+welcome back aliens let's continue the series on Spring framework Target for this video is 150 comments so to this point we were able to work with spring
+boot but then we want to also explore how do you work with spring framework without spring Boot and then uh to achieve that what we have done is we got
+this Dev we got this app uh basically we were trying to create the object for Dev so when I say we are trying to create the object basically I'm asking spring
+framework to give me the object as you can see uh we have done that uh in the configuration so if I show you the configuration which
+is spring.xml we got three objects here so every time you want the object from Spring framework if you are not using springboard we have to use some
+configuration we are using XML here you can also do that in different ways but in XML if you are doing that we can use
+Bean tags uh you can see we got a bean tag with the ID Dev and the class name is Dev uh we got another Bean tag which
+is Dev one and the class is dev then we got laptop of class laptop so in total when you run this application your
+spring framework will see this and say okay it's my job to create these three objects and it will do that for you and in the container basically in the ioc
+container or you can call it a spring container you will find this objects you can see we got uh three objects here two for Dev and one for laptop why this
+happening is because we have done that in the bean configuration you can see here three different beans and the IDS for the particular first object the ID
+is Dev for the second object is Dev one and for the third object laptop it is your laptop right so these are the idas
+for it now what we want to do is let's say in the dev class I have some properties so in this particular video
+let's discuss how do you work with the injections the seter injection and the Constructor injection to do that uh of
+course what I want ultimately is to have the laptop object here okay maybe I I mean I just want to introduce a
+reference I want spring to give this object because at this point is just a reference it's not the object so let's
+say in the build if you try to say laptop. comile which is a method of laptop class it will not work reason is
+laptop this one is just a reference we have not assigned an object here or we have not instantiated here or we have
+not specified the memory here so by default null and when you run this it will give you our favorite error which is N Point exception and we don't want
+it right so ultimately we want this object to be passed but at this point I will just comment it we'll use it later because this will this will not work and
+to understand how do you inject let's start simple what I will do is uh let me create a simple variable here and maybe the variable name or variable uh name is
+age of course you can go with any name doesn't matter but let's say I'm saying age here and in this build I want to print the age so whenever someone calls
+the build I want to print the age or if you don't want to do that from here we can do one more thing see uh app is a main class right this is where you have
+your main method and if you say you got this object here let me just uncomment this you got this object here of Dev class and you're calling build let me
+say I don't want to call build now what I just want to do is I want to print the value for age so what I will do is I will simply say out and obj do AG now
+since it's a int variable let me show you that let me just minimize this thing we don't need that uh let me just put that here on the side yeah okay so if
+you see age is a int variable and if you when you try to access this it will try to pick up the default value so what do you think the default value for AG is of
+course it's a in value so default value will be zero and when you run this you will get zero let me just try this so run this app and now you can see it
+prints zero yeah we got this output as well is because we were working with the Constructor ignore that we got this zero
+here right now I want to assign some values to it and we can do that right so we can simply say a age is equal to some
+value 8 or 10 because nowadays children at the age of 78 they are doing programming uh it's fun and weird at the
+same point but anyway the point is we have assigned a value to it and if you have noticed I'm not using private modifier here that's on purpose is
+because I want to use this variable directly here not a good practice but since we are into learning stage we want to see what are things happening behind the scene so I'm doing that here okay
+and so we can pass it now what I want to do is I don't want want to I mean of course we should run this first just to see if this is working and you can see
+we got eight so you can assign the value from here or you can assign the value from here as well you can say obj do Ag
+and you can set whatever value you want to want here let's say 18 and if I run this uh it should be 18 is because
+initially you have assigned eight when the object was creating uh but then later on when you are running this after the object creation you are replacing
+the value with 18 and that's why just 18 here now let me just make this variable as a private variable because that's the ideal way and I don't want to assign the
+value from here not a good idea to assign hard hardcoded values now since this is a variable which is private if you want to access this from outside
+example if you here if you try to see that it says uh age has a private access so we can't directly access it we need a
+getter and Setter for that so what I will do is uh I will just create a geta Setter after this Constructor here so
+right click and say hey I want uh geta sets for this for this particular variable and I got it so you can see we got the geta we got the seta okay and if
+you want to assign the value this is not a good way you can simply say set age you can set the age as 18 and whatever value you want to assign and here you
+can say obj do getage right and now if you done this what you're expecting is of course we want 18 and that's what we
+got here but what if you don't assign the value let's say we are not assigning a value here and if I run this uh you can see say we got zero cool but now the
+point is I want to assign this value using spring framework so I don't want to do that here or here I want to assign some value with the help of spring so I
+want to inject the value how do I do that now since we are saying we want to we want spring to do it we have to do the configuration in this spring.xml
+file and how do we do that see when you are creating this object here what you can do is in this particular Bean tag
+there are multiple options you can assign properties because ultimately these are called properties right for for the object so you can define a property now this is a inbuilt tag
+inside this spring so you can say a property and then in this property you can assign a name of a property so which property you want to change I want to
+change the value for the age property with what so I have to assign the value as well so let's see the value is maybe different value 12 I think this is the
+ideal age to start programming not 8 so anyway so uh we got age as 12 and now let's run this and let's see what
+happens if run this you can see we got 12 that means we are assigning okay when
+I say V uh spring is assigning the value of 12 to AG variable right so that's
+what that's what is happening here so when I say when I'm I'm creating I'm getting this object the object which got created inside your container now it has
+a age variable and the value is 12 so the moment you create this instance it will have the value 12 because of of this setting here but what about the dev
+one is it applied there as well let's try so what I will do is I will just go back here and say Dev 1 and if you run
+this uh you can see is not for Dev 1 so when I say Dev one which is uh this particular thing here the value for age is still zero because we have not
+assigned the value for that and how do we know that so if you see the bin we not assigning a property here okay and since we are not using it we can also
+remove it right so we can just go back here and say go back to Dev because we don't have Dev one at this point and run this it will go back to 12 so this is
+how basically you use set injection but we have one more which is Constructor injection how do we do that so what I will do is I will create one more
+Constructor here uh which is a parameterized Constructor so just right click here and say hey generate a Constructor for me which will take int
+age as a parameter and you got it here and I want to inject the value of age not with the setter but with the Constructor so that means I will just go
+back here in this spring.xml file and here instead of using a property because property will use seter I can just come
+in that section and we can use something called a Constructor argument and in this you can specify the value as whatever value you want let's say 14 in
+this case and in of I will just say self closing tags yeah so instead of using a property I'm going to use a Constructor
+this time it will use this Constructor and you can see when you say Dev Constructor it was getting printed here right because initially we were using a
+default Constructor now since we are using a parameterized Constructor I will just say Dev one Constructor just to
+differentiate between the parameterize and the default one okay and now let me run this now what will happen is with the with the help of this Constructor
+argument tag we can assign the value with the help of Constructor and you can see it says Dev one right which is the
+parameterized Constructor output and the value is 14 cool so that's how basically you can use Constructor and
+Setter okay but there are certain things which you have to remember in the property we have used name in Constructor we are not doing that it's
+because we have a Constructor which takes only one parameter but if you want you can also specify name here there's a name property here if you can use that
+you can say age but since we only have one parameter you can skip that if you have two parameters and if you want to specify the sequence you can also use
+index uh you can specify for index zero index one so at this point we just have one but let's say in case if you have two two parameter here let's say age and
+salary in that case you can specify the index zero for age and index one for salary so you just have to say Constructor arguments two times cool so
+that's how basically you use a seter injection and the Constructor injection but then that was for the simple
+variable right what about a variable like laptop now this is not a simple variable this is a reference variable right which is you have a class
+reference there and how do we achieve that so what I will do is I will just come in this Constructor so we don't want to work with age anymore so I can
+just come in that section let's only focus on the laptop now when I say Focus what I want to do is in the dev when you
+say build right example in the app when you are calling this build build will call the method called compile and with those settings okay let let me also
+comment this age I don't want to print age uh let me run there's no age now it's just a Constructor and you can see we got an
+eror it says the laptop the cannot invoke is because we got nullo exception it says this laptop is null okay null is
+because we have not created the object we just got the reference of it which is here so what I want to do is we know that in the container we do have the
+object of laptop we have it here we just have to inject this to the developer object right the instance and how do we
+do that of course we can use a spring here so don't you think laptop is also a property what I can do is uh for this
+particular Dev I can simply specify a property but this time not for the age but for the laptop right and then we can
+assign a value to it okay hold on now that's a problem for the age we can assign the value because that's a int variable that's a primitive variable
+laptop is not a primitive variable it's a reference variable you can't simply assign a value to it so what to do so instead of assigning a value we can use
+something so if I say control space you can see we get two options not one we get a ref and we get value so we can use ref for the reference but the question
+is what should we specify in the reference now that's a question if you go down we do have this laptop object
+here right and the ID for that is laptop so the same ID so instead of using laptop let me just try one more thing I was say lap one so this is the ID we
+need to use here I mean we can also use laptop I just don't want you to get confused between laptop laptop is it the class laptop or the instance laptop or
+the name laptop so I just change the name of a bean which is initially it was laptop I say lap lab one and that lap one I'm using here so what we are trying
+to do is we are saying hey I'm creating this object okay so when say I spring when I says hey Spring create the object spring says okay let me try to create
+the object for Dev but the moment it is trying to create the object it will create the object for sure but it will see at the property and say Hey you know
+we need to get the laptop reference here and where do we find it so the name of the reference is lap one so it will search the container by saying hey do we
+have any object of the laptop or any object with the name lap one and it will find that it was it is there right and
+it will try to connect it so basically what we are doing is we are doing a wiring here so we are wiring the laptop
+object into the dev object so that that wiring is what is helping to do that but will it really work let's try so what I will do is I will just run this and we
+got the ER I was not expecting the error but we got the error let's try to solve it now so the error if I go up and know
+it's good to get errors you get something new every time uh it says be property laptop is not writable or invalid oh okay okay see
+when we specify the property for the age we have used data stus for it for the laptop we have not specified the data STS yet my bad so what I will do is uh
+we need to get the gets and sets in fact we need sets not getter but we'll have both they come the parcel uh so I say
+generate and get set for laptop and now we have it okay I don't think it should complain now uh let's relaunch it oh
+it's working you can see it says compiling so that was the issue we have not specified the GS and what we have done is we have specified a property for laptop and we are saying that reference
+is lab one cool right so this is how basically you reference it now this is a Setter injection for the reference
+variable what about the Constructor let's try so what I will do is let's go back to the same Constructor which we are using earlier but instead of saying
+int AG let me say laptop laptop and here
+this do laptop should be equal to laptop okay so inste of age I'm going for the the laptop now and in here we can
+specify a in fact I will do that here I'll say constru arguments and then inste of using a value which we have used for INT or for the integer variable
+let's use ref and say the same thing which is lab one and our job is done so this is the Constructor injection let me
+try this and it works you can see it says Dev one which is the Constructor for the parameterise Constructor and we got compiling so this is working this is
+the Constructor injection now which is better it depends if the variable is something which is compulsory when you get the object it's better to go with
+Constructor but if the variable is optional you can go with Setter because uh if you say you want to use a
+Constructor that means you need to have it when you are creating the object for Dev Setter you can set it later because we can call the setter method later not
+the Constructor so yeah that's how basically you work with seter and the Constructor injection with the help of primitive values and the reference values so I I hope uh it was fun we'll
+see you in the next video

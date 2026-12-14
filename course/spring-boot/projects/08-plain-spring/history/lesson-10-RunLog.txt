@@ -1,0 +1,14 @@
+IDE Run → age = 0
+IDE Run → age = 8
+IDE Run → age = 18
+IDE diagnostic → age has private access in Dev
+IDE Run → getAge() returns 18
+IDE Run → age returns to 0
+IDE Run → dev.getAge() returns 12
+IDE Run → dev1.getAge() returns 0
+IDE Run → age = 12 again
+IDE Run → parameterized constructor and age 14
+IDE Run → NullPointerException
+IDE Run → bean property laptop is not writable
+IDE Run → lap1 injected into Dev
+IDE Run → constructor receives lap1

@@ -1,0 +1,2 @@
+Spring Boot: convention and automatic configuration
+Plain Spring: explicit dependency and container configuration

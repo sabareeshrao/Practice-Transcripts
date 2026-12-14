@@ -15,3 +15,7 @@ Maven is unavailable in the local environment and DNS access to GitHub/Maven Cen
 ### Follow-up integration checks
 
 All 158 explorer states (including step 0) were checked for valid logical-path mapping and no unintroduced files. Project POMs and active Java sources share the same logical directory. Browser responses and IDE diagnostics are categorized separately. JavaScript syntax checks passed for the engine, adapter, evolution module and test script. The model was executed directly from the committed source data; browser interaction and live Maven execution remain unverified.
+
+## Lessons 8–10 extension
+
+268 steps, 170 learning IDs, 37 logical files, 53 execution events. Prior 157 steps preserved. 24 new XML runtime checkpoint assertions, 20 prior checks and 61 revision diff comparisons passed in the deterministic model. 269 logical explorer states validated. XML syntax/bean outcomes are inferred from reconstructed source; the original screen and live Spring execution remain unverified. The exact malformed pasted header is represented by an explicitly illustrative invalid character.

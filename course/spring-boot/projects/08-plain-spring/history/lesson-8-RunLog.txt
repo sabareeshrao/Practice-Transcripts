@@ -1,0 +1,6 @@
+IDE Run App.main()
+IDE autocomplete: @Component / ApplicationContext unavailable
+Maven repository search → copy dependency → Load Maven Changes
+IDE Run → getBean on unrefreshed context
+IDE Run → spring.xml is not found
+IDE Run → XML parser reaches end of file

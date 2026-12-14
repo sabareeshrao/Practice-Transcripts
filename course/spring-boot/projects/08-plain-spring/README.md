@@ -1,0 +1,3 @@
+# Plain Spring Framework (lessons 8–10)
+
+`final/` is the coherent reconstructed Maven project using Java 21 and historical spring-context 6.1.6. It intentionally does not use Spring Boot. `snapshots/` contains successive versions of each logical source/configuration file; some are deliberately invalid. Do not compile snapshots together. Original on-screen code, exact XML pasted character, archetype/JUnit version and diagnostics were not available; the malformed XML is illustrative. Minimal POMs omit unspecified JUnit settings; final project uses inferred package spelling. The version is retained for course fidelity, not recommended for new production deployments. No live Maven run is claimed.

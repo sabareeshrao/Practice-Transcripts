@@ -15,3 +15,11 @@ Existing SPRING lesson IDs and replay steps 1–26 preserved. Java simulator unc
 ## Replay v4
 
 The active explorer now shows one evolving logical Java file; historical snapshots remain in the coordinate map and source archive. Use **Changes** and **Runtime** in the execution panel for line diffs and inferred bean state. See [AUDIT.md](AUDIT.md) for verification and limitations.
+
+## Lessons 8–10 — Plain Spring Framework
+
+- 8. [8 Spring without Boot.txt](transcripts/8%20Spring%20without%20Boot.txt) — 25 replay steps, starts at 158
+- 9. [9 Spring XML Config.txt](transcripts/9%20Spring%20XML%20Config.txt) — 27 replay steps, starts at 183
+- 10. [10 Constructor and Setter Injection in Spring.txt](transcripts/10%20Constructor%20and%20Setter%20Injection%20in%20Spring.txt) — 59 replay steps, starts at 210
+
+A separate demo-spring project uses explicit Maven spring-context 6.1.6 and XML bean definitions. Java, POM, and XML revisions evolve in the same logical explorer; the runtime view models named beans, injected primitive values, references and configuration failures. Reconstructed final sources are in `course/spring-boot/projects/08-plain-spring/final/`. The empty XML, invalid schema and missing setter are intentional error stages. No live Maven execution is claimed.
