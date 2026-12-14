@@ -11,3 +11,7 @@ All seven original source transcripts are archived unchanged under `transcripts/
 - 7. [7 Autowire using Spring Boot.txt](transcripts/7%20Autowire%20using%20Spring%20Boot.txt) — 62 steps
 
 Existing SPRING lesson IDs and replay steps 1–26 preserved. Java simulator unchanged. Follow shared MENTOR-GUIDELINES.md.
+
+## Replay v4
+
+The active explorer now shows one evolving logical Java file; historical snapshots remain in the coordinate map and source archive. Use **Changes** and **Runtime** in the execution panel for line diffs and inferred bean state. See [AUDIT.md](AUDIT.md) for verification and limitations.

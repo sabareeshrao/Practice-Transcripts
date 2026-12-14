@@ -61,5 +61,9 @@
   "steps": 157,
   "learningBlocks": 103,
   "terminalEvents": 26,
-  "transcriptsCompleted": 7
+  "transcriptsCompleted": 7,
+  "logicalFiles": 26,
+  "revisionDiffs": 28,
+  "architectureConnections": 140,
+  "replayEngine": "evolving-file-view-v4"
 }
