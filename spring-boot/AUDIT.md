@@ -11,3 +11,7 @@
 ## Outstanding verification
 
 Maven is unavailable in the local environment and DNS access to GitHub/Maven Central is blocked. No live Spring build or browser interaction is claimed. Use Java 21 and Maven to run the reconstructed projects in `course/spring-boot/projects/05-web-demo`, `06-di-demo`, and `07-autowire/final`. Run `node spring-boot/verify-replay.cjs` from the repository root to repeat model tests. Snapshot directories intentionally contain historical errors and must not be compiled together.
+
+### Follow-up integration checks
+
+All 158 explorer states (including step 0) were checked for valid logical-path mapping and no unintroduced files. Project POMs and active Java sources share the same logical directory. Browser responses and IDE diagnostics are categorized separately. JavaScript syntax checks passed for the engine, adapter, evolution module and test script. The model was executed directly from the committed source data; browser interaction and live Maven execution remain unverified.
