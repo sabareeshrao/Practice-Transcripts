@@ -1,0 +1,3 @@
+javac --version
+java --version
+javac --version

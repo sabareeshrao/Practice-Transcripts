@@ -22,17 +22,17 @@ window.TRANSCRIPT_TERMINAL={
   "JAVA-CORE-010": [
     [
       "note",
-      "Windows: add the installed JDK bin directory to PATH, then reopen the terminal."
+      "Open Windows Environment Variables; add the installed JDK bin folder to the existing PATH list."
+    ],
+    [
+      "note",
+      "Save the settings. Do not replace existing PATH entries."
     ]
   ],
   "JAVA-CORE-011": [
     [
-      "command",
-      "$ java --version"
-    ],
-    [
-      "output",
-      "Java 17.x"
+      "note",
+      "Open VS Code's integrated terminal."
     ],
     [
       "command",
@@ -40,7 +40,7 @@ window.TRANSCRIPT_TERMINAL={
     ],
     [
       "output",
-      "javac 17.x"
+      "Compiler resolves successfully (version check reconstructed; exact arguments not shown)."
     ]
   ],
   "JAVA-CORE-012": [
@@ -107,6 +107,10 @@ window.TRANSCRIPT_TERMINAL={
   ],
   "JAVA-CORE-019": [
     [
+      "note",
+      "Reuse the prior command by typing it again or using the up-arrow history; exact keypress not confirmed."
+    ],
+    [
       "command",
       "jshell> System.out.println(\"Hello World\");"
     ],
@@ -128,7 +132,23 @@ window.TRANSCRIPT_TERMINAL={
     ],
     [
       "error",
-      "Compilation failed: standalone statement outside a class (reconstructed diagnostic)."
+      "Hello.java:1: error: class, interface, enum, or record expected"
+    ],
+    [
+      "error",
+      "System.out.println(\"Hello World\");"
+    ],
+    [
+      "error",
+      "^"
+    ],
+    [
+      "error",
+      "1 error"
+    ],
+    [
+      "note",
+      "Diagnostic reproduced locally with javac 21 --release 17; exact video diagnostic unknown."
     ]
   ],
   "JAVA-CORE-028": [
@@ -143,8 +163,8 @@ window.TRANSCRIPT_TERMINAL={
       "$ javac Hello.java"
     ],
     [
-      "output",
-      "Compilation successful; Hello.class generated (no console output on successful javac)."
+      "note",
+      "No console output on success. Hello.class is generated; next step reveals it in the explorer."
     ]
   ],
   "JAVA-CORE-030": [
@@ -155,6 +175,92 @@ window.TRANSCRIPT_TERMINAL={
     [
       "output",
       "Hello World"
+    ]
+  ],
+  "JAVA-CORE-034": [
+    [
+      "note",
+      "Reopen Command Prompt after updating PATH."
+    ],
+    [
+      "command",
+      "$ javac --version"
+    ],
+    [
+      "output",
+      "javac 17.x (illustrative version)"
+    ]
+  ],
+  "JAVA-CORE-035": [
+    [
+      "note",
+      "VS Code integrated terminal — course/"
+    ],
+    [
+      "command",
+      "$ java --version"
+    ],
+    [
+      "output",
+      "Java 17.x (illustrative)"
+    ],
+    [
+      "command",
+      "$ javac --version"
+    ],
+    [
+      "output",
+      "javac 17.x (illustrative)"
+    ]
+  ],
+  "JAVA-CORE-036": [
+    [
+      "note",
+      "Attempt to clear screen (exact command not recoverable)."
+    ],
+    [
+      "error",
+      "Screen clear did not work; exact diagnostic unavailable."
+    ]
+  ],
+  "JAVA-CORE-037": [
+    [
+      "note",
+      "Previous JShell session is replaced; exact exit command not provided."
+    ],
+    [
+      "command",
+      "$ jshell"
+    ],
+    [
+      "output",
+      "New JShell session started (reconstructed)."
+    ]
+  ],
+  "JAVA-CORE-038": [
+    [
+      "note",
+      "A second string is printed; its exact wording is unavailable. Placeholder shown below."
+    ],
+    [
+      "command",
+      "jshell> System.out.println(\"<another text>\");"
+    ],
+    [
+      "output",
+      "<another text> (illustrative placeholder)"
+    ]
+  ],
+  "JAVA-CORE-039": [
+    [
+      "note",
+      "Terminal screen cleared before compilation (exact command not supplied)."
+    ]
+  ],
+  "JAVA-CORE-040": [
+    [
+      "note",
+      "Hello.class exists in the output folder. Locally verified: 415 bytes, Java 17 class-file major version 61."
     ]
   ]
 };

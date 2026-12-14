@@ -1,0 +1,3 @@
+# Attempt to clear the screen (exact command unknown)
+jshell
+System.out.println("<another text>");
