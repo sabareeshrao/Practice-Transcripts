@@ -1,0 +1,9 @@
+Java syntax, loops, conditions, arrays
+Exceptions, threads and collections
+OOP: classes, objects, interfaces, abstraction
+Build tool choices: Maven or Gradle
+Course choice: Maven
+JDBC: database connectivity
+Hibernate: ORM foundation for Spring Data JPA
+XML: configuration
+JSON: client/server data exchange

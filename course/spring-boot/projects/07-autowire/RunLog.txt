@@ -1,0 +1,15 @@
+IDE Run -> Dev.build() -> laptop.compile()
+IDE Run -> manual Laptop -> compile()
+IDE Run -> Spring wires Laptop into Dev
+IDE Run -> single constructor receives Laptop
+IDE Run -> missing dependency wiring
+IDE Run -> setter is not invoked for injection
+IDE Run -> @Autowired setter receives Laptop
+IDE Run -> Computer dependency resolves to Laptop
+IDE Run -> application startup fails due to ambiguous Computer dependency
+Expected resolution with Desktop component disabled
+IDE Run -> Computer resolves to Desktop
+IDE Run -> primary Laptop bean selected
+IDE Run -> more than one primary bean found
+IDE Run -> qualified Laptop bean selected
+IDE Run -> qualified Desktop bean selected

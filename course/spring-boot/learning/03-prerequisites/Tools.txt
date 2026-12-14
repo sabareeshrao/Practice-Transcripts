@@ -1,0 +1,5 @@
+VS Code | Eclipse | IntelliJ IDEA
+Course: IntelliJ IDEA Community
+Spring 5: Java 8 baseline
+Spring 6: Java 17 minimum
+Course JDK: Java 21 LTS

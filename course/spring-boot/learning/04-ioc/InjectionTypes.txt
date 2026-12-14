@@ -1,0 +1,4 @@
+Dependency supplied through constructor parameter
+Dependency supplied through setter method
+Field injection: direct field assignment
+Prefer explicit dependencies and interface-based design for testability

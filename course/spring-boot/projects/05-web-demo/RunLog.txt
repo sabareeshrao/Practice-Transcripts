@@ -1,0 +1,4 @@
+Generate ZIP -> unzip -> Open in IntelliJ IDEA Community
+Maven import -> inspect Jackson, Micrometer, embedded Tomcat, Spring Boot and Spring Framework
+IDE Run DemoAppApplication -> embedded Tomcat starts
+Browser -> http://localhost:<logged-port>/ -> Hello World Welcome to Telusko

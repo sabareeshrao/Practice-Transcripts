@@ -1,0 +1,6 @@
+Object creation -> management -> disposal
+Avoid unnecessary object creation
+IoC = transfer control of object creation and management to an external mechanism
+IoC: principle
+DI: technique to supply required dependencies
+Controller receives Service instead of creating it

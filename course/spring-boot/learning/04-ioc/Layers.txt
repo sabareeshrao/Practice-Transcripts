@@ -1,0 +1,7 @@
+Client (browser/mobile) -> server-side Java -> database or external service
+Controller: accept requests
+Service: business logic
+Repository: database access
+Controller needs Service
+Service needs Repository
+Ordinary Java: new Service(), new Repository()

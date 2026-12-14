@@ -6,52 +6,60 @@
       "file": "1 What is Spring Framework.txt",
       "source": "https://www.youtube.com/watch?v=Zxwq3aW9ctU",
       "status": "simulated",
-      "steps": 11
+      "steps": 11,
+      "startStep": 1
     },
     {
       "id": 2,
       "file": "2  Project for Spring Tutorial.txt",
       "source": "https://www.youtube.com/watch?v=Ia90r-SrKZk",
       "status": "simulated",
-      "steps": 15
+      "steps": 15,
+      "startStep": 12
     },
     {
       "id": 3,
       "file": "3  Prerequisite and Tools required for Spring.txt",
       "source": "https://www.youtube.com/watch?v=6C6L3Q7nDJU",
-      "status": "archived — pending",
-      "steps": 0
+      "status": "simulated",
+      "steps": 9,
+      "startStep": 27
     },
     {
       "id": 4,
       "file": "4  IoC and DI in Spring.txt",
       "source": "https://www.youtube.com/watch?v=5cRaQqQb14Q",
-      "status": "archived — pending",
-      "steps": 0
+      "status": "simulated",
+      "steps": 12,
+      "startStep": 36
     },
     {
       "id": 5,
       "file": "5 What is Spring Boot.txt",
       "source": "https://www.youtube.com/watch?v=L0v_3MzC1io",
-      "status": "archived — pending",
-      "steps": 0
+      "status": "simulated",
+      "steps": 20,
+      "startStep": 48
     },
     {
       "id": 6,
       "file": "6  Dependency Injection using Spring Boot.txt",
       "source": "https://www.youtube.com/watch?v=9EoAXpjnsxM",
-      "status": "archived — pending",
-      "steps": 0
+      "status": "simulated",
+      "steps": 28,
+      "startStep": 68
     },
     {
       "id": 7,
       "file": "7 Autowire using Spring Boot.txt",
       "source": "https://www.youtube.com/watch?v=ET39IFffr24",
-      "status": "archived — pending",
-      "steps": 0
+      "status": "simulated",
+      "steps": 62,
+      "startStep": 96
     }
   ],
-  "steps": 26,
-  "learningBlocks": 20,
-  "terminalEvents": 0
+  "steps": 157,
+  "learningBlocks": 103,
+  "terminalEvents": 26,
+  "transcriptsCompleted": 7
 }

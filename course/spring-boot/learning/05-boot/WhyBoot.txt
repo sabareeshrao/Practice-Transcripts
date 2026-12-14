@@ -1,0 +1,8 @@
+Not every class needs an object
+Spring configuration declares selected managed objects
+Traditional web application -> WAR -> external servlet container (e.g. Tomcat)
+Spring Boot sits on Spring Framework
+Opinionated defaults and faster startup
+Convention over configuration
+Extra transitive dependencies may be present
+Defaults can be customized

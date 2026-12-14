@@ -1,0 +1,5 @@
+IDE Run with new Dev()
+IDE compiler diagnostic: obj might not have been initialized
+IDE Run with null reference
+IDE Run -> getBean(Dev.class) fails
+IDE Run -> Spring-managed Dev.build()
