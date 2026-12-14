@@ -1,0 +1,4 @@
+Spring Framework: underlying capabilities
+Spring Boot: rapid application setup and API development
+Core Spring feature: Dependency Injection
+Detailed implementation: later lessons

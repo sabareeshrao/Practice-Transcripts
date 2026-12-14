@@ -1,0 +1,48 @@
+#2  Project for Spring Tutorial
+
+URL: https://www.youtube.com/watch?v=Ia90r-SrKZk
+Views: 273K views
+Date: N/A
+Duration: 5:06
+Channel: Telusko
+
+Transcript
+
+welcome back aliens my name is EV ready and let's continue the series on Spring framework in the last video we have talked about what is spring and then we
+have discussed that we can build applications the Enterprise application web application with the help of spring framework and before we talk about the
+actual topic and discuss what other components are let's talk about the project we are going to do of course right when you are learning something
+you want to do some project side by side now this is the project which you're going to build of course this doesn't look like a good UI but that doesn't
+matter we are learning here spring framework not HTML Cs and JavaScript right so let's focus on the features of the back end and just to show how it
+will look on the front end of course designing can be a different thing you can help me in that but this is what we're going to build now we are trying to build a simple e-commerce website of
+course we are not we cannot build Amazon here that's a huge application but a simple e-commerce website where someone
+can lease their products and someone can buy it of course not doing the end to endend part of sending the product from the warehouse to the client but at least
+a a person should be able to add to the cart or something like that so this is what we're going to build of course from scratch and while learning a concept so
+let's say if we talk about one concept and we'll see how do we include that Concept in this project and slowly we are going to build this so this is not
+what you will see in the first video after this uh you will see something blank and we don't have anything there we'll build from scratch okay but before we talk about this uh let's set the
+Target so as I mentioned before for the first video of spring we set the target for 50 comments uh this time since we got a good response let's set the target
+for 200 comments okay that's how I'll be motivated for the next video so please motivate me make sure that we complete the target of 200 comments so coming
+back here this is what we going to build so this is the homepage now on the homepage I can see certain products here I can see a laptop or a fan or a
+telephone or do of course uh they should have some images as well but we'll see how do we put that here later or you can
+help us if you are good with UI you will find the link in description so let's say if I want to buy a fan so if I click on fan here this is the detail about the
+fan uh this is a fan icon we got the product name the brand uh description and the
+price then we got an option of R to cut then we got stock available five product listed on this date and even I can
+update this I I should be able to update this detail maybe I want to say the description is not just stop speed but also silent fan or something like that
+so in that case I should be able to update it and we should be able to delete this example if I click on delete now it's gone you can see fan is not
+there okay so we have to refresh the homepage yeah so the fan is not there so this is how basically you can add update and delete the products from the page
+also we can sort this by category example here we got do in fashion so you can see the category is fashion here and if you see this telephone this is in
+electronics so we should be able to sort the products based on the category it's not uh complete yet but we'll build it
+we'll build to categorize it and if I go back to homepage this is what you will see if I go to Tesco here that takes you
+to the Tesco homepage this is the official page of Tesco go back here and yeah this is what I want also I should
+be able to search the product and it's not implemented yet no problem we'll do that cool so this is what we have now this is what you're going to build now
+if I want to show you the code for this this is the code for the existing project uh you can see we have two sections here we got a backend and we
+got a front end here uh let me close all the code files because I don't want to confuse you with the code files okay so we got a front end and we got a back end
+here now front end is built with react again this is not a react playlist so we are not going to focus on the react one but we I will show you how the react
+code looks like but uh not in this video in the the video and then this is the back end this is what we need to build
+so example let's say if I give you just a front end of course you will see the page but then the page will not have any products because the back end is not
+there so we have to slowly build this back end to give something to the front end okay that's what we going to build and uh let's say if you don't want to
+build a front end you don't want to work with react you can also test this with your uh rest clients it can be Postman or or some other clients let me know in
+the comments with what client you have used before apart from Postman okay so this is what we are going to build and this is a basically a web application
+but then when you talk about spring we're not going to directly start with web application we'll start with the spring code what if you want to build a standard application and you want to
+achieve the same thing where you should be able to list the products or delete the products how we going to do that so we'll start with that and then we'll
+move towards the web part so yeah that's it from this video where we talked about the project which you're going to build and I hope you're excited and remember the target for this video is 200
+comments also if I can get uh 500 likes that will be awesome see you in the next video bye-bye

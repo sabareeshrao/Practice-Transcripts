@@ -1,0 +1,5 @@
+Target: small e-commerce application
+Focus: product listing and shopping features
+Focus: Spring backend
+Frontend design is not the learning objective
+Build progressively from a blank project

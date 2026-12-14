@@ -1,0 +1,9 @@
+Existing preview structure:
+frontend/ — React UI
+backend/ — Spring application to build
+React frontend -> request product information -> Spring backend -> product data
+Without backend: page may render, but product data is absent
+REST client (e.g. Postman) -> backend requests -> responses
+React UI is optional for backend testing
+Learning sequence:
+Standalone Spring application -> product listing/deletion concepts -> web application

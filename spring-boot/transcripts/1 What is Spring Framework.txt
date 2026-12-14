@@ -1,0 +1,44 @@
+#1 What is Spring Framework?
+
+URL: https://www.youtube.com/watch?v=Zxwq3aW9ctU
+Views: 984K views
+Date: N/A
+Duration: 4:28
+Channel: Telusko
+
+Transcript
+
+Welcome back aliens. My name is Avindi and in this video we'll talk about spring framework. When you talk about the enterprise market the most famous language there is Java because when you
+want to build huge application which are scalable secure Java is preferred and the one of the biggest ecosystem for the
+enterprise applications is in Java and the framework the most famous framework for Java is spring. Now when I say most
+famous there are other frameworks as well which are quite famous but not more than spring because it solves the problem of developers. See spring
+started in 2003. It's not a new framework right? It's it's old. It's been 21 years now. The reason it started is to solve the problem of Java e. Java
+e is used to build enterprise application and it was great. The only problem is it was complex and heavy to make it lightweight to make it simple.
+Spring came up with a project and of course initially it was a project but later on they added some more projects.
+So initially it was spring framework which provides some features and later on they started adding more modules to
+it. And now when you say spring is not just a framework or a project it's basically an umbrella. It has multiple
+sub projects to it. And whenever you want to build enterprise level solutions and not just that if even if you want to make a simple application you can use
+spring. One of the issue a lot of people talk about about spring is it's heavy.
+It's you have to write a lot of codes in Java not with the latest version of Java and not with Spring framework. Spring
+basically has something called Spring Boot and using that you can build your first API in minutes maybe 2 minutes.
+It's that fast. Spring framework it's fun. It has multiple modules. So let me just head towards the Spring framework or Spring website. So you can go to
+spring.io and it has details about everything. So what is spring? Uh you can see they have different events coming up. Ignore that. Uh so what you
+can do with spring is you can build microservices, you can build reactive applications, you can build for cloud, I can build web applications, serverless.
+I mean multiple options are there. But the beauty is if you go to the spring projects. Now this is a project and if you expand this it's huge. When I say
+huge I just have to click on view all projects and every time I go to this place there's a chance that there will be new project added. example we got
+spring spring boot I was talking about it is one of the easiest way to build projects uh we got spring framework spring cloud spring data spring security
+spring AI so yeah we can also build AI applications using spring now uh we got uh thing which I use spring web services
+and there are other projects as well which you can see here initial days we used to they used to keep everything in one section but now we have a separate sections for it the extra projects so
+this are the projects which we have in spring so basically it provides you a lot of different features. One of the best feature about spring and that's how
+it started is dependency injection. What exactly it is we'll talk about in the upcoming videos. The plan is to actually
+create the entire series for spring. And you might be saying, hey, we already have that on channel. What we have on channel is spring 5. We're talking about
+spring 6. And for that basically, I need motivation. Of course, it will take a lot of time and I need motivation from you. Of course, I will motivate you to
+learn and practice it. You have to also motivate me to keep making videos. You can do that by commenting on this video.
+Also like the video so that I will know that yes I have to spend uh enough time and energy to make this series and you are waiting for it. So let me know that
+by liking the video. Comment something in the videos maybe spring or uh waiting for the next video. I need comments that give me the motivation and it also helps
+the YouTube algorithm to promote the video right. uh so you can do that in the comments and maybe the setting the target is a new trend. So maybe let's
+say 50 comments let's start slow and then we'll build up. So yeah in the entire series the plan is to actually talk about dependency injection spring core uh spring web you can build web
+application using spring and we have talked about the project here. So we have that in the spring uh we can have web spring web we can also have spring data jpa for cor for database
+connectivity uh we'll talk about spring boot how do we build application so the the idea is to also make videos on spring security uh we have talked about
+spring data also the cloud applications cloud deployment and again I need your motivation there so yeah that's it from
+spring is a framework using which you can build enterprise level applications to know more uh wait for the upcoming videos see you in the next video everyone Bye-bye.

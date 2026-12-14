@@ -1,0 +1,1 @@
+window.TRANSCRIPT_TERMINAL={};

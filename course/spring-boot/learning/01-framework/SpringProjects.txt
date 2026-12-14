@@ -1,0 +1,6 @@
+Application types: microservices, reactive, cloud, web, serverless
+Spring Boot | Spring Framework | Spring Cloud
+Spring Data | Spring Security | Spring AI | Spring Web Services
+Spring 6 learning roadmap:
+Core and DI -> Spring Web -> Spring Data JPA -> Spring Boot
+Future topics: Security and cloud deployment

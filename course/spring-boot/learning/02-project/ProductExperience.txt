@@ -1,0 +1,11 @@
+Homepage: laptop, fan, telephone and other products
+Product images: later improvement
+Product details: name, brand, description, price
+Stock availability, listed date and product icon
+Shopping action: add a selected product to cart
+Full order fulfillment is outside current scope
+Update example: fan description can mention silent operation
+Delete the fan -> refresh homepage -> fan is absent
+Categories: fashion, electronics
+Category-based sorting or filtering: planned
+Product search: not implemented in preview

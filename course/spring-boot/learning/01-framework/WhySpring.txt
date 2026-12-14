@@ -1,0 +1,5 @@
+Enterprise applications: scalable and secure systems
+Java: an enterprise application ecosystem
+2003: Spring emerged to simplify enterprise Java
+Goal: lighter and simpler development
+Spring Framework -> additional modules -> Spring umbrella of projects
